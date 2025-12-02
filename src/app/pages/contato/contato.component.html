@@ -1,0 +1,84 @@
+<header class="header-ford">
+    <div class="header-container">
+        <img src="img/logo-ford-256.png" class="logo-ford"/>
+
+        <nav class="menu">
+            <a href="/">Home</a>
+            <a href="/lancamento">Lançamento</a>
+            <a href="/contato">Contato</a>
+        </nav>
+    </div>
+    
+</header>
+<div class="forms">
+    <div>
+        <img src="assets/img/xls 2.2 diesel.jpg">
+    </div>
+
+    <div>
+        <h2 class="titulo">Sobre Você</h2>
+
+        <form #form="ngForm" (ngSubmit)="enviar(form)">
+
+            <input type="text" name="nome" ngModel placeholder="NOME*" class="fordform" required>
+            <input type="text" name="sobrenome" ngModel placeholder="SOBRENOME*" class="fordform" required>
+            <input type="email" name="email" ngModel placeholder="E-MAIL*" class="fordform" required>
+            <input type="text" name="cpf" ngModel placeholder="CPF*" class="fordform" required>
+            <input type="text" name="telefone" ngModel placeholder="TELEFONE*" class="fordform" required>
+
+            <select name="contato" ngModel class="fordform" required>
+                <option value="">COMO DESEJA SER CONTATADO</option>
+                <option>TELEFONE</option>
+                <option>E-MAIL</option>
+            </select>
+
+            <div class="textoLGPD">
+                Os dados serão mantidos em nossa base apenas enquanto desejar.
+            </div>
+
+            <div class="textoLGPD">
+                <input type="checkbox" (change)="termoAceito = !termoAceito">
+                <label>Sim. Li e concordo com os 
+                    <a href="https://www.ford.com.br/politica-de-privacidade/" target="_blank">
+                        Termos e Condições
+                    </a>.
+                </label>
+            </div>
+
+            <div class="textoLGPD">
+                <input type="checkbox" name="promocoes" ngModel>
+                <label>Sim. Quero receber promoções e novidades.</label>
+            </div>
+
+            <button type="submit" [disabled]="!termoAceito" 
+                [class.desabilitado]="!termoAceito"
+                [class.habilitado]="termoAceito">
+                Enviar
+            </button>
+
+        </form>
+    </div>
+</div>
+
+<footer class="footer-ford">
+    <div class="footer-container">
+
+        <nav class="social-nav">
+            <span>Redes Sociais</span>
+
+            <a href="https://www.facebook.com/FordBrasil/" target="_blank">
+                <img src="img/facebook-50.png" alt="Facebook">
+            </a>
+
+            <a href="https://www.youtube.com/@ford/videos" target="_blank">
+                <img src="img/youtube-squared-50.png" alt="YouTube">
+            </a>
+
+            <a href="https://www.instagram.com/fordbrasil/" target="_blank">
+                <img src="img/instagram-logo-50.png" alt="Instagram">
+            </a>
+        </nav>
+
+        <img src="img/ford-96.png" class="footer-logo"/>
+    </div>
+</footer>

@@ -1,0 +1,49 @@
+<link rel="stylesheet" href="/src/styles.css">
+<header class="header-ford">
+    <div class="header-container">
+        <img src="img/logo-ford-256.png" class="logo-ford"/>
+
+        <nav class="menu">
+            <a href="/">Home</a>
+            <a href="/lancamento">Lançamento</a>
+            <a href="/contato">Contato</a>
+        </nav>
+    </div>
+    
+</header>
+<div class="home-container">
+  
+
+  <section class="carousel-section">
+    <app-carousel 
+      [slides]="[
+        { image: 'imagem_1.jpg', title: 'Nova Ranger 2022', link: '/lancamento' },
+        { image: 'imagem_2.jpg', title: 'Ford: Nossa História', link: '/lancamento' },
+        { image: 'imagem_3.jpg', title: 'Ford Bronco 2022', link: '/lancamento' }
+      ]">
+    </app-carousel>
+  </section>
+</div>
+
+<footer class="footer-ford">
+    <div class="footer-container">
+
+        <nav class="social-nav">
+            <span>Redes Sociais</span>
+
+            <a href="https://www.facebook.com/FordBrasil/" target="_blank">
+                <img src="img/facebook-50.png" alt="Facebook">
+            </a>
+
+            <a href="https://www.youtube.com/@ford/videos" target="_blank">
+                <img src="img/youtube-squared-50.png" alt="YouTube">
+            </a>
+
+            <a href="https://www.instagram.com/fordbrasil/" target="_blank">
+                <img src="img/instagram-logo-50.png" alt="Instagram">
+            </a>
+        </nav>
+
+        <img src="/src/assets/img/ford-96.png" class="footer-logo"/>
+    </div>
+</footer>

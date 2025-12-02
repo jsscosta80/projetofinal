@@ -1,0 +1,158 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* ---------------- HEADER FORD ---------------- */
+
+.header-ford {
+    background: #003399; /* Azul Ford */
+    padding: 18px 0;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.25);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-ford {
+    width: 130px;
+    filter: drop-shadow(0px 0px 3px white);
+}
+
+.menu a {
+    color: #ffffff;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: 700;
+    margin: 0 16px;
+    padding-bottom: 3px;
+    transition: 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+.menu a:hover {
+    border-bottom: 2px solid #ffffff;
+    color: #A8C7FF;
+}
+
+/* ---------------- FOOTER FORD ---------------- */
+
+.footer-ford {
+    background: #1B357E;
+    padding: 25px 0;
+    color: white;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 25px;
+}
+
+.social-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-nav span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.social-nav img {
+    width: 32px;
+    transition: 0.3s ease;
+}
+
+.social-nav img:hover {
+    transform: scale(1.15);
+}
+
+.footer-logo {
+    width: 70px;
+    filter: drop-shadow(0px 0px 5px rgba(255,255,255,0.8));
+}
+
+/* ---------------- BOTÕES FORD ---------------- */
+
+button {
+    background: #003399;
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #1B357E;
+    transform: scale(1.05);
+}
+
+/* ---------------- RESPONSIVIDADE ---------------- */
+
+@media (max-width: 768px) {
+
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu a {
+        font-size: 18px;
+        margin: 8px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .menu {
+        flex-direction: column;
+    }
+
+    .social-nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo-ford {
+        width: 110px;
+    }
+}
